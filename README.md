@@ -2,7 +2,8 @@
 
 ## Overview
 
-This is a personal portfolio website for Lynn Jepkemboi Bitok, a software engineer specializing in web development, mobile applications, and IT consultancy. The website showcases my skills, experience, projects, services, and contact information in a clean, modern, and responsive single-page layout.
+This is a personal portfolio website for Lynn Jepkemboi Bitok, a software engineer specializing in web development, mobile applications, and IT consultancy. The website showcases my skills, experience, projects, services, and contact information in a clean, modern, and responsive single-page layout.<br> 
+View my project at https://lynn-portfolio-theta.vercel.app/
 
 ## Project Structure
 
@@ -70,3 +71,4 @@ This project is for personal portfolio use.
 ---
 
 For any questions or collaboration inquiries, please use the contact form on the website or reach out via the provided social media links.
+
